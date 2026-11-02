@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hacettepe İşletme - Akademik Birim Kalite Komisyonu (A-BİKAK)</title>
+    <script src="../loader.js"></script>
+
+    <style>
+    :root {
+      --k-kirmizi:#ac232d; --k-kirmizi-koyu:#7e161d;
+      --k-metin:#1e293b; --k-soluk:#64748b;
+      --k-kenar:#e2e8f0; --k-zemin:#f8fafc;
+    }
+    .kalite { font-family:'Open Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+      color:var(--k-metin); max-width:1080px; margin:0 auto; padding:0 clamp(14px,3vw,24px) 60px; }
+
+    .kalite-hero { background:linear-gradient(135deg,#ac232d 0%,#7e161d 100%); color:#fff;
+      padding:clamp(52px,8vw,80px) 20px clamp(66px,10vw,100px); text-align:center;
+      clip-path:ellipse(150% 100% at 50% 0%);
+      margin:0 calc(50% - 50vw) 40px; }
+    .kalite-hero h1 { font-size:clamp(26px,3.2vw,2.75rem); font-weight:700;
+      line-height:1.15; margin:0; color:#fff; }
+    .kalite-hero p { margin:14px 0 0; font-size:clamp(14px,1.6vw,16px); opacity:.9; color:#fff; }
+
+    .kalite h2 { font-size:clamp(19px,2.2vw,24px); font-weight:700; color:var(--k-metin);
+      margin:0 0 18px; padding-bottom:10px; border-bottom:2px solid var(--k-zemin);
+      display:flex; align-items:center; gap:10px; }
+    .kalite h2 i { color:var(--k-kirmizi); font-size:.9em; }
+
+    .kalite p.giris { font-size:15.5px; color:#475569; line-height:1.7; margin:0 0 28px; }
+
+    .kalite-tablo-sar { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+    .kalite-tablo { width:100%; border-collapse:collapse; font-size:14.5px; min-width:640px; }
+    .kalite-tablo th { background:var(--k-zemin); color:var(--k-soluk); font-weight:700;
+      text-align:left; padding:12px 14px; border:1px solid var(--k-kenar);
+      text-transform:uppercase; font-size:11px; letter-spacing:.6px; }
+    .kalite-tablo td { padding:13px 14px; border:1px solid var(--k-kenar); vertical-align:top; }
+    .kalite-tablo tbody tr:nth-child(even) { background:var(--k-zemin); }
+    .kalite-tablo td.ad { font-weight:700; color:var(--k-metin); }
+    .kalite-tablo td.gorev { white-space:nowrap; color:#475569; }
+    .kalite-tablo td.birim { color:#475569; }
+    .kalite-tablo a { color:var(--k-kirmizi); font-weight:600; text-decoration:none; word-break:break-all; }
+    .kalite-tablo a:hover { text-decoration:underline; }
+
+    @media (max-width:768px) {
+      .kalite-tablo { font-size:13px; }
+      .kalite-tablo th, .kalite-tablo td { padding:10px; }
+    }
+    </style>
+</head>
+
+<body>
+    <div class="kalite-hero">
+        <h1>Akademik Birim Kalite Komisyonu (A-BİKAK)</h1>
+        <p>Hacettepe Üniversitesi İktisadi ve İdari Bilimler Fakültesi İşletme Bölümü</p>
+    </div>
+
+    <div class="kalite">
+        <h2><i class="fas fa-users-cog"></i> Komisyon Üyeleri</h2>
+
+        <div class="kalite-tablo-sar">
+        <table class="kalite-tablo">
+            <thead>
+                <tr>
+                    <th style="width:28%;">Adı Soyadı</th>
+                    <th style="width:18%;">Görevi</th>
+                    <th style="width:26%;">Birim</th>
+                    <th style="width:28%;">İletişim</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="ad">Prof. Dr. Pınar BAYHAN KARAPINAR</td>
+                    <td class="gorev">Komisyon Başkanı</td>
+                    <td class="birim">Bölüm Başkanı</td>
+                    <td><a href="mailto:pbayhan@hacettepe.edu.tr">pbayhan@hacettepe.edu.tr</a></td>
+                </tr>
+                <tr>
+                    <td class="ad">Doç. Dr. Arzu İLSEV</td>
+                    <td class="gorev">Başkan Vekili</td>
+                    <td class="birim">Bölüm Başkan Yardımcısı</td>
+                    <td><a href="mailto:ailsev@hacettepe.edu.tr">ailsev@hacettepe.edu.tr</a></td>
+                </tr>
+                <tr>
+                    <td class="ad">Prof. Dr. Mine ÖMÜRGÖNÜLŞEN</td>
+                    <td class="gorev">Üye</td>
+                    <td class="birim">Üretim Yönetimi Anabilim Dalı</td>
+                    <td><a href="mailto:mergun@hacettepe.edu.tr">mergun@hacettepe.edu.tr</a></td>
+                </tr>
+                <tr>
+                    <td class="ad">Doç. Dr. Niray TUNÇEL</td>
+                    <td class="gorev">Üye</td>
+                    <td class="birim">Pazarlama Anabilim Dalı</td>
+                    <td><a href="mailto:niraytuncel@hacettepe.edu.tr">niraytuncel@hacettepe.edu.tr</a></td>
+                </tr>
+                <tr>
+                    <td class="ad">Doç. Dr. Mustafa ÇİMEN</td>
+                    <td class="gorev">Üye</td>
+                    <td class="birim">Sayısal Yöntemler Anabilim Dalı</td>
+                    <td><a href="mailto:mcimen@hacettepe.edu.tr">mcimen@hacettepe.edu.tr</a></td>
+                </tr>
+                <tr>
+                    <td class="ad">Nuray YETİK</td>
+                    <td class="gorev">Üye</td>
+                    <td class="birim">Bölüm Sekreteri</td>
+                    <td><a href="mailto:nuray.yetik@hacettepe.edu.tr">nuray.yetik@hacettepe.edu.tr</a></td>
+                </tr>
+                <tr>
+                    <td class="ad">Fatma Neva ÖZEN</td>
+                    <td class="gorev">Üye</td>
+                    <td class="birim">Öğrenci Kalite Elçisi</td>
+                    <td><a href="mailto:fatmaozen@hacettepe.edu.tr">fatmaozen@hacettepe.edu.tr</a></td>
+                </tr>
+            </tbody>
+        </table>
+        </div>
+    </div>
+</body>
+
+</html>

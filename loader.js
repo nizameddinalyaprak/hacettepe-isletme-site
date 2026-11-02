@@ -220,7 +220,8 @@
         { dosya: 'announcements.html', yollar: ['duyurular', 'duyurudeneme'], sorgu: ['announcements'], ozel: 'duyurular' },
         { dosya: 'contact.html', yollar: ['iletisim-13', 'contact_us-149'], sorgu: ['contact'] },
         { dosya: 'bachelor_program.html', yollar: ['lisans_programi-91', 'undergraduate_program-129'], sorgu: ['bachelor_program'] },
-        { dosya: 'academic_calendar.html', yollar: ['akademik_takvimler-119', 'academic_calendar-185'], sorgu: ['academic_calendar'] }
+        { dosya: 'academic_calendar.html', yollar: ['akademik_takvimler-119', 'academic_calendar-185'], sorgu: ['academic_calendar'] },
+        { dosya: 'abikak.html', yollar: ['abikak_komisyonu-1510', 'abikak'], sorgu: ['abikak'] }
     ];
 
     function rotaEslesiyorMu(rota) {
@@ -1159,6 +1160,7 @@
                                 <div class="dropdown-header">KURUMSAL</div>
                                 <a href="https://isletme.hacettepe.edu.tr/tr/menu/bolum_hakkinda-75" class="dropdown-item">Bölüm Hakkında</a>
                                 <a href="https://isletme.hacettepe.edu.tr/tr/menu/yonetim-77" class="dropdown-item">Yönetim</a>
+                                <a href="https://isletme.hacettepe.edu.tr/tr/abikak_komisyonu-1510" class="dropdown-item">Akademik Birim Kalite Komisyonu (A-BİKAK)</a>
                                 <div class="dropdown-divider"></div>
                                 <div class="dropdown-header">PERSONEL</div>
                                 <a href="https://isletme.hacettepe.edu.tr/tr/menu/ogretim_uyelerigorevlileri-211" class="dropdown-item">Öğretim Üyeleri/Görevlileri</a>
