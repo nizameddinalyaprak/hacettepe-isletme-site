@@ -1057,15 +1057,13 @@
             <div class="menu_genel" style="width: 100%; border-bottom: none;">
                 <div class="hi-nav-container">
                     <a href="https://isletme.hacettepe.edu.tr/en" class="hi-brand-logo" style="text-decoration: none; margin-right: auto;">
-                        <div class="logo">
+                        <div class="logo" role="img" aria-label="Hacettepe University 60th Anniversary" style="background-image: url('${baseUrl}/images/logo-60-hu-en.png');">
                             <div class="logo_yazi">
                                 <div class="brand-normal">
-                                    <div class="banner_uni">HACETTEPE UNIVERSITY</div>
-                                    <div class="banner_uni_bolum">Department of Business Administration</div>
+                                    <div class="banner_uni_bolum brand-unit">Department of Business Administration</div>
                                 </div>
                                 <div class="brand-sticky" style="display: none;">
-                                    <span class="banner_uni" style="font-size: 20px;">HACETTEPE</span>
-                                    <span class="banner_uni_bolum" style="font-size: 20px; margin-left: 6px; font-weight: 300; margin-top: 0; color: #222;">BUSINESS</span>
+                                    <span class="banner_uni_bolum brand-unit" style="margin-top: 0;">BUSINESS</span>
                                 </div>
                             </div>
                         </div>
@@ -1135,17 +1133,15 @@
 
 
                     <a href="https://isletme.hacettepe.edu.tr/tr" class="hi-brand-logo" style="text-decoration: none; margin-right: auto;">
-                        <div class="logo">
+                        <div class="logo" role="img" aria-label="Hacettepe Üniversitesi 60. Yıl">
                             <div class="logo_yazi">
 
                                 <div class="brand-normal">
-                                    <div class="banner_uni">HACETTEPE ÜNİVERSİTESİ</div>
-                                    <div class="banner_uni_bolum">İşletme Bölümü</div>
+                                    <div class="banner_uni_bolum brand-unit">İşletme Bölümü</div>
                                 </div>
 
                                 <div class="brand-sticky" style="display: none;">
-                                    <span class="banner_uni" style="font-size: 20px;">HACETTEPE</span>
-                                    <span class="banner_uni_bolum" style="font-size: 20px; margin-left: 6px; font-weight: 300; margin-top: 0; color: #222;">İŞLETME</span>
+                                    <span class="banner_uni_bolum brand-unit" style="margin-top: 0;">İŞLETME</span>
                                 </div>
                             </div>
                         </div>
@@ -1837,7 +1833,7 @@
     <footer id="hi-custom-footer">
         <div class="hi-footer-container">
             <div class="hi-footer-brand">
-                <h4>HACETTEPE UNIVERSITY</h4>
+                <img src="${baseUrl}/images/logo-60-hu-disi.png" alt="Hacettepe University 60th Anniversary" class="hi-footer-logo60">
                 <h5>DEPARTMENT OF BUSINESS ADMINISTRATION</h5>
                 <div class="hi-footer-address">
                     Beytepe Campus, 06800<br>
@@ -1892,7 +1888,7 @@
     <footer id="hi-custom-footer">
         <div class="hi-footer-container">
             <div class="hi-footer-brand">
-                <h4>HACETTEPE ÜNİVERSİTESİ</h4>
+                <img src="${baseUrl}/images/logo-60-hu-disi.png" alt="Hacettepe Üniversitesi 60. Yıl" class="hi-footer-logo60">
                 <h5>İŞLETME BÖLÜMÜ</h5>
                 <div class="hi-footer-address">
                     Beytepe Yerleşkesi, 06800<br>

@@ -164,11 +164,12 @@
 /* Logo Setup (Matches legacy_style.css but with external fallback for local preview) */
 .logo {
     position: relative;
-    background: url("images/logo.svg") left center no-repeat;
-    background-size: auto 55px;
-    /* Logo icin soldan bosluk birakiyoruz */
-    padding-left: 50px;
-    min-height: 60px;
+    /* 60. Yil logosu (Rektorluk 11.10.2026 tarihli yazisi) */
+    background: url("images/logo-60-hu-tr.png") left center no-repeat;
+    background-size: auto 40px;
+    /* Logo icin soldan bosluk birakiyoruz (40px yukseklikte genislik ~188px) */
+    padding-left: 200px;
+    min-height: 56px;
     display: flex;
     align-items: center;
     transition: all 0.3s ease;
@@ -182,8 +183,8 @@
 }
 
 .menu_genel.sticky-active .logo {
-    background-size: auto 40px;
-    padding-left: 50px;
+    background-size: auto 32px;
+    padding-left: 162px;
     min-height: 44px;
 }
 
@@ -356,4 +357,21 @@
         display: inline-block;
         width: auto;
     }
+}
+
+/* 60. Yil logosu yaninda yer alan birim adi */
+.brand-unit {
+    font-family: 'Open Sans', 'Segoe UI', sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    color: #222;
+    line-height: 1.1;
+    padding-left: 12px;
+    border-left: 1px solid #dcdcdc;
+    white-space: nowrap;
+}
+
+.menu_genel.sticky-active .brand-unit {
+    font-size: 16px;
+    padding-left: 10px;
 }

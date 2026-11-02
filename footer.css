@@ -191,3 +191,16 @@
         text-align: center;
     }
 }
+
+/* 60. Yil logosu - footer (ters/beyaz surum) */
+.hi-footer-logo60 {
+    display: block;
+    height: 42px;
+    width: auto;
+    max-width: 100%;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+    .hi-footer-logo60 { height: 34px; }
+}
