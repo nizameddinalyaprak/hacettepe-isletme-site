@@ -6,12 +6,6 @@
     "type": "academic"
   },
   {
-    "startDate": "2026-04-06",
-    "endDate": "2026-04-10",
-    "title": "Ara Sınavlar",
-    "type": "exam"
-  },
-  {
     "startDate": "2025-09-16",
     "endDate": "2025-09-16",
     "title": "Güz Yarıyılı Yandal/Çift Anadal Değerlendirme ve Sonuçların İlanı",
@@ -25,21 +19,15 @@
   },
   {
     "startDate": "2025-09-22",
-    "endDate": "2025-09-28",
-    "title": "Mezuniyetine En Fazla Üç Dersi Kalan Öğrencilerin Sınavları",
-    "type": "exam"
-  },
-  {
-    "startDate": "2025-09-22",
     "endDate": "2025-09-22",
     "title": "Tüm Programlarda Ders Başlangıç Tarihi",
     "type": "term"
   },
   {
-    "startDate": "2025-12-28",
-    "endDate": "2025-12-28",
-    "title": "Tüm Programlarda Ders Bitiş Tarihi",
-    "type": "term"
+    "startDate": "2025-09-22",
+    "endDate": "2025-09-28",
+    "title": "Mezuniyetine En Fazla Üç Dersi Kalan Öğrencilerin Sınavları",
+    "type": "exam"
   },
   {
     "startDate": "2025-10-01",
@@ -66,6 +54,12 @@
     "type": "holiday"
   },
   {
+    "startDate": "2025-12-28",
+    "endDate": "2025-12-28",
+    "title": "Tüm Programlarda Ders Bitiş Tarihi",
+    "type": "term"
+  },
+  {
     "startDate": "2026-01-01",
     "endDate": "2026-01-01",
     "title": "Yılbaşı",
@@ -78,10 +72,10 @@
     "type": "exam"
   },
   {
-    "startDate": "2026-01-21",
-    "endDate": "2026-01-21",
-    "title": "Yarıyıl Genel Sınav Sonuçlarının İletilmesi Son Günü",
-    "type": "admin"
+    "startDate": "2026-01-19",
+    "endDate": "2026-01-19",
+    "title": "Bahar Yarıyılı Yandal/Çift Anadal Kontenjanlarının Açıklanması",
+    "type": "academic"
   },
   {
     "startDate": "2026-01-19",
@@ -90,10 +84,10 @@
     "type": "holiday"
   },
   {
-    "startDate": "2026-01-19",
-    "endDate": "2026-01-19",
-    "title": "Bahar Yarıyılı Yandal/Çift Anadal Kontenjanlarının Açıklanması",
-    "type": "academic"
+    "startDate": "2026-01-21",
+    "endDate": "2026-01-21",
+    "title": "Yarıyıl Genel Sınav Sonuçlarının İletilmesi Son Günü",
+    "type": "admin"
   },
   {
     "startDate": "2026-01-26",
@@ -121,21 +115,15 @@
   },
   {
     "startDate": "2026-02-16",
-    "endDate": "2026-02-22",
-    "title": "Mezuniyetine En Fazla Üç Dersi Kalan Öğrencilerin Sınavları",
-    "type": "exam"
-  },
-  {
-    "startDate": "2026-02-16",
     "endDate": "2026-02-16",
     "title": "Tüm Programlarda Ders Başlangıç Tarihi",
     "type": "term"
   },
   {
-    "startDate": "2026-05-24",
-    "endDate": "2026-05-24",
-    "title": "Tüm Programlarda Ders Bitiş Tarihi",
-    "type": "term"
+    "startDate": "2026-02-16",
+    "endDate": "2026-02-22",
+    "title": "Mezuniyetine En Fazla Üç Dersi Kalan Öğrencilerin Sınavları",
+    "type": "exam"
   },
   {
     "startDate": "2026-02-20",
@@ -168,6 +156,12 @@
     "type": "holiday"
   },
   {
+    "startDate": "2026-04-06",
+    "endDate": "2026-04-10",
+    "title": "Ara Sınavlar",
+    "type": "exam"
+  },
+  {
     "startDate": "2026-04-23",
     "endDate": "2026-04-23",
     "title": "Ulusal Egemenlik ve Çocuk Bayramı",
@@ -184,6 +178,12 @@
     "endDate": "2026-05-19",
     "title": "Atatürk'ü Anma Gençlik ve Spor Bayramı",
     "type": "holiday"
+  },
+  {
+    "startDate": "2026-05-24",
+    "endDate": "2026-05-24",
+    "title": "Tüm Programlarda Ders Bitiş Tarihi",
+    "type": "term"
   },
   {
     "startDate": "2026-05-26",
@@ -210,6 +210,20 @@
     "type": "exam"
   },
   {
+    "startDate": "2026-06-22",
+    "endDate": "2026-07-03",
+    "title": "Lisansüstü Başvuruların Kabul Edilmesi (I. Alım)",
+    "type": "academic",
+    "level": "graduate"
+  },
+  {
+    "startDate": "2026-06-22",
+    "endDate": "2026-07-03",
+    "title": "Lisansüstü Yatay Geçiş Başvurularının Kabul Edilmesi (I. Alım)",
+    "type": "academic",
+    "level": "graduate"
+  },
+  {
     "startDate": "2026-07-01",
     "endDate": "2026-07-01",
     "title": "Bütünleme Sınav Sonuçlarının İletilmesi Son Günü",
@@ -229,281 +243,17 @@
     "type": "exam"
   },
   {
-    "startDate": "2026-07-15",
-    "endDate": "2026-07-15",
-    "title": "Demokrasi ve Milli Birlik Günü",
-    "type": "holiday"
-  },
-  {
-    "startDate": "2026-08-30",
-    "endDate": "2026-08-30",
-    "title": "Zafer Bayramı",
-    "type": "holiday"
-  },
-  {
-    "startDate": "2026-10-28",
-    "endDate": "2026-10-29",
-    "title": "Cumhuriyet Bayramı",
-    "type": "holiday"
-  },
-  {
-    "startDate": "2026-09-14",
-    "endDate": "2026-09-18",
-    "title": "Yeni Kazanan Öğrencilerin Oryantasyon Dersi",
-    "type": "academic",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2026-09-30",
-    "endDate": "2026-10-02",
-    "title": "Ekle-Sil Haftası",
-    "type": "academic",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2026-10-02",
-    "endDate": "2026-10-02",
-    "title": "Öğrenci Katkı Payı/Öğrenim Ücretlerinin Ödenmesinin Son Günü",
-    "type": "deadline",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2026-10-13",
-    "endDate": "2026-10-13",
-    "title": "Erasmus Giden Öğrencilerin Geç Ders Kayıt Son Tarihi",
-    "type": "deadline",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-01-04",
-    "endDate": "2027-01-17",
-    "title": "Önlisans ve Lisans Programlarında Yarıyıl Genel Sınavları",
-    "type": "exam",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-01-20",
-    "endDate": "2027-01-20",
-    "title": "Yarıyıl Genel Sınav Sonuçlarının İletilmesi Son Günü",
-    "type": "admin",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-01-25",
-    "endDate": "2027-01-31",
-    "title": "Bütünleme Sınavları",
-    "type": "exam",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-02-03",
-    "endDate": "2027-02-03",
-    "title": "Bütünleme Sınav Sonuçlarının İletilmesi Son Günü",
-    "type": "admin",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-02-15",
-    "endDate": "2027-02-21",
-    "title": "Mezuniyetine En Fazla Üç Dersi Kalan Öğrencilerin Sınavları",
-    "type": "exam",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2026-08-10",
-    "endDate": "2026-08-10",
-    "title": "Güz Yarıyılı Yandal/Çift Anadal Kontenjanlarının Açıklanması",
-    "type": "academic",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2026-08-28",
-    "endDate": "2026-08-28",
-    "title": "Güz Yarıyılı Yandal/Çift Anadal Son Başvuru Tarihi",
-    "type": "deadline",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2026-08-31",
-    "endDate": "2026-09-15",
-    "title": "Güz Yarıyılı Yandal/Çift Anadal Değerlendirme ve Sonuçların İlan Tarihleri",
-    "type": "admin",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-01-18",
-    "endDate": "2027-01-18",
-    "title": "Bahar Yarıyılı Yandal/Çift Anadal Kontenjanlarının Açıklanması",
-    "type": "academic",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-02-05",
-    "endDate": "2027-02-05",
-    "title": "Bahar Yarıyılı Yandal/Çift Anadal Son Başvuru Tarihi",
-    "type": "deadline",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-02-08",
-    "endDate": "2027-02-19",
-    "title": "Bahar Yarıyılı Yandal/Çift Anadal Değerlendirme ve Sonuçların İlan Tarihleri",
-    "type": "admin",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-02-10",
-    "endDate": "2027-02-12",
-    "title": "Ders Programlarının Yapılması",
-    "type": "academic",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-02-24",
-    "endDate": "2027-02-26",
-    "title": "Ekle-Sil Haftası",
-    "type": "academic",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-02-26",
-    "endDate": "2027-02-26",
-    "title": "Öğrenci Katkı Payı/Öğrenim Ücretlerinin Ödenmesinin Son Günü",
-    "type": "deadline",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-03-16",
-    "endDate": "2027-03-16",
-    "title": "Erasmus Giden Öğrencilerin Geç Ders Kayıt Son Tarihi",
-    "type": "deadline",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-06-14",
-    "endDate": "2027-06-27",
-    "title": "Önlisans ve Lisans Programlarında Yarıyıl Genel Sınavları",
-    "type": "exam",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-06-30",
-    "endDate": "2027-06-30",
-    "title": "Yarıyıl Genel Sınav Sonuçlarının İletilmesi Son Günü",
-    "type": "admin",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-07-05",
-    "endDate": "2027-07-11",
-    "title": "Bütünleme Sınavları",
-    "type": "exam",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-07-14",
-    "endDate": "2027-07-14",
-    "title": "Bütünleme Sınav Sonuçlarının İletilmesi Son Günü",
-    "type": "admin",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-07-26",
-    "endDate": "2027-08-01",
-    "title": "Mezuniyetine En Fazla Üç Dersi Kalan Öğrencilerin Sınavları",
-    "type": "exam",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2026-10-28",
-    "endDate": "2026-10-29",
-    "title": "Cumhuriyet Bayramı",
-    "type": "holiday",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-01-01",
-    "endDate": "2027-01-01",
-    "title": "Yılbaşı",
-    "type": "holiday",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-03-08",
-    "endDate": "2027-03-11",
-    "title": "Ramazan Bayramı",
-    "type": "holiday",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-04-23",
-    "endDate": "2027-04-23",
-    "title": "Ulusal Egemenlik ve Çocuk Bayramı",
-    "type": "holiday",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-05-01",
-    "endDate": "2027-05-01",
-    "title": "Emek ve Dayanışma Günü",
-    "type": "holiday",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-05-15",
-    "endDate": "2027-05-19",
-    "title": "Kurban Bayramı",
-    "type": "holiday",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-05-19",
-    "endDate": "2027-05-19",
-    "title": "Atatürk'ü Anma Gençlik ve Spor Bayramı",
-    "type": "holiday",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-07-15",
-    "endDate": "2027-07-15",
-    "title": "Demokrasi ve Milli Birlik Günü",
-    "type": "holiday",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-08-30",
-    "endDate": "2027-08-30",
-    "title": "Zafer Bayramı",
-    "type": "holiday",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2027-10-28",
-    "endDate": "2027-10-29",
-    "title": "Cumhuriyet Bayramı",
-    "type": "holiday",
-    "level": "undergraduate"
-  },
-  {
-    "startDate": "2026-06-22",
-    "endDate": "2026-07-03",
-    "title": "Lisansüstü Başvuruların Kabul Edilmesi (I. Alım)",
-    "type": "academic",
-    "level": "graduate"
-  },
-  {
-    "startDate": "2026-06-22",
-    "endDate": "2026-07-03",
-    "title": "Lisansüstü Yatay Geçiş Başvurularının Kabul Edilmesi (I. Alım)",
-    "type": "academic",
-    "level": "graduate"
-  },
-  {
     "startDate": "2026-07-14",
     "endDate": "2026-07-17",
     "title": "Lisansüstü Genel Başarı Değerlendirme Sınavları (I. Alım)",
     "type": "exam",
     "level": "graduate"
+  },
+  {
+    "startDate": "2026-07-15",
+    "endDate": "2026-07-15",
+    "title": "Demokrasi ve Milli Birlik Günü",
+    "type": "holiday"
   },
   {
     "startDate": "2026-07-20",
@@ -520,16 +270,23 @@
     "level": "graduate"
   },
   {
+    "startDate": "2026-08-10",
+    "endDate": "2026-08-10",
+    "title": "Güz Yarıyılı Yandal/Çift Anadal Kontenjanlarının Açıklanması",
+    "type": "academic",
+    "level": "undergraduate"
+  },
+  {
     "startDate": "2026-08-17",
     "endDate": "2026-08-20",
-    "title": "Lisansüstü Yeni Kazanan Öğrenci Kayıtları (I. Alım)",
+    "title": "Lisansüstü Yatay Geçişi Kabul Edilen Öğrenci Kayıtları (I. Alım)",
     "type": "academic",
     "level": "graduate"
   },
   {
     "startDate": "2026-08-17",
     "endDate": "2026-08-20",
-    "title": "Lisansüstü Yatay Geçişi Kabul Edilen Öğrenci Kayıtları (I. Alım)",
+    "title": "Lisansüstü Yeni Kazanan Öğrenci Kayıtları (I. Alım)",
     "type": "academic",
     "level": "graduate"
   },
@@ -546,6 +303,26 @@
     "title": "Lisansüstü Yedek Listeden Kayıt Hakkı Elde Eden Öğrencilerin Kayıtları (I. Alım)",
     "type": "academic",
     "level": "graduate"
+  },
+  {
+    "startDate": "2026-08-28",
+    "endDate": "2026-08-28",
+    "title": "Güz Yarıyılı Yandal/Çift Anadal Son Başvuru Tarihi",
+    "type": "deadline",
+    "level": "undergraduate"
+  },
+  {
+    "startDate": "2026-08-30",
+    "endDate": "2026-08-30",
+    "title": "Zafer Bayramı",
+    "type": "holiday"
+  },
+  {
+    "startDate": "2026-08-31",
+    "endDate": "2026-09-15",
+    "title": "Güz Yarıyılı Yandal/Çift Anadal Değerlendirme ve Sonuçların İlan Tarihleri",
+    "type": "admin",
+    "level": "undergraduate"
   },
   {
     "startDate": "2026-09-01",
@@ -576,6 +353,20 @@
     "level": "graduate"
   },
   {
+    "startDate": "2026-09-14",
+    "endDate": "2026-09-18",
+    "title": "Lisansüstü Ders Programlarının Yapılması ve Harç Ödemeleri",
+    "type": "academic",
+    "level": "graduate"
+  },
+  {
+    "startDate": "2026-09-14",
+    "endDate": "2026-09-18",
+    "title": "Yeni Kazanan Öğrencilerin Oryantasyon Dersi",
+    "type": "academic",
+    "level": "undergraduate"
+  },
+  {
     "startDate": "2026-09-16",
     "endDate": "2026-09-16",
     "title": "Lisansüstü Yedek Listeden Kayıt Hakkı Elde Eden Öğrencilerin İlanı (II. Alım)",
@@ -583,9 +374,29 @@
     "level": "graduate"
   },
   {
+    "startDate": "2026-09-16",
+    "endDate": "2026-09-18",
+    "title": "Ders Programlarının Yapılması",
+    "type": "academic",
+    "level": "undergraduate"
+  },
+  {
     "startDate": "2026-09-17",
     "endDate": "2026-09-17",
     "title": "Lisansüstü Yedek Listeden Kayıt Hakkı Elde Eden Öğrencilerin Kayıtları (II. Alım)",
+    "type": "academic",
+    "level": "graduate"
+  },
+  {
+    "startDate": "2026-09-21",
+    "endDate": "2026-09-21",
+    "title": "Tüm Programlarda Ders Başlangıç Tarihi",
+    "type": "term"
+  },
+  {
+    "startDate": "2026-09-28",
+    "endDate": "2026-10-02",
+    "title": "Lisansüstü Ders Ekle-Sil Haftası",
     "type": "academic",
     "level": "graduate"
   },
@@ -597,31 +408,44 @@
     "level": "graduate"
   },
   {
-    "startDate": "2026-09-14",
-    "endDate": "2026-09-18",
-    "title": "Lisansüstü Ders Programlarının Yapılması ve Harç Ödemeleri",
-    "type": "academic",
-    "level": "graduate"
-  },
-  {
-    "startDate": "2026-09-28",
+    "startDate": "2026-09-30",
     "endDate": "2026-10-02",
-    "title": "Lisansüstü Ders Ekle-Sil Haftası",
+    "title": "Ekle-Sil Haftası",
     "type": "academic",
-    "level": "graduate"
+    "level": "undergraduate"
   },
   {
-    "startDate": "2027-01-04",
-    "endDate": "2027-01-15",
-    "title": "Lisansüstü Yarıyıl Genel Sınavları",
-    "type": "exam",
-    "level": "graduate"
+    "startDate": "2026-10-02",
+    "endDate": "2026-10-02",
+    "title": "Öğrenci Katkı Payı/Öğrenim Ücretlerinin Ödenmesinin Son Günü",
+    "type": "deadline",
+    "level": "undergraduate"
   },
   {
-    "startDate": "2027-01-20",
-    "endDate": "2027-01-20",
-    "title": "Lisansüstü Genel Sınav Notlarının İletilmesi Son Günü",
-    "type": "admin",
+    "startDate": "2026-10-13",
+    "endDate": "2026-10-13",
+    "title": "Erasmus Giden Öğrencilerin Geç Ders Kayıt Son Tarihi",
+    "type": "deadline",
+    "level": "undergraduate"
+  },
+  {
+    "startDate": "2026-10-28",
+    "endDate": "2026-10-29",
+    "title": "Cumhuriyet Bayramı",
+    "type": "holiday"
+  },
+  {
+    "startDate": "2026-10-28",
+    "endDate": "2026-10-29",
+    "title": "Cumhuriyet Bayramı",
+    "type": "holiday",
+    "level": "undergraduate"
+  },
+  {
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-18",
+    "title": "Lisansüstü Tez Savunma Sınavı Jüri Tekliflerinin Enstitüye Bildirilmesi Son Günü",
+    "type": "deadline",
     "level": "graduate"
   },
   {
@@ -632,39 +456,31 @@
     "level": "graduate"
   },
   {
-    "startDate": "2026-12-18",
-    "endDate": "2026-12-18",
-    "title": "Lisansüstü Tez Savunma Sınavı Jüri Tekliflerinin Enstitüye Bildirilmesi Son Günü",
-    "type": "deadline",
-    "level": "graduate"
+    "startDate": "2026-12-27",
+    "endDate": "2026-12-27",
+    "title": "Tüm Programlarda Ders Bitiş Tarihi",
+    "type": "term"
   },
   {
-    "startDate": "2027-01-15",
+    "startDate": "2027-01-01",
+    "endDate": "2027-01-01",
+    "title": "Yılbaşı",
+    "type": "holiday",
+    "level": "undergraduate"
+  },
+  {
+    "startDate": "2027-01-04",
     "endDate": "2027-01-15",
-    "title": "Lisansüstü Yeterlik Sınavına Girilmesinin Son Günü",
-    "type": "deadline",
+    "title": "Lisansüstü Yarıyıl Genel Sınavları",
+    "type": "exam",
     "level": "graduate"
   },
   {
-    "startDate": "2027-01-20",
-    "endDate": "2027-01-20",
-    "title": "Lisansüstü Tez Savunma Sınavına Girilmesinin Son Günü",
-    "type": "deadline",
-    "level": "graduate"
-  },
-  {
-    "startDate": "2027-01-22",
-    "endDate": "2027-01-22",
-    "title": "Yüksek Lisans Tez Önerilerinin Enstitüye Bildirilmesinin Son Günü",
-    "type": "deadline",
-    "level": "graduate"
-  },
-  {
-    "startDate": "2027-01-29",
-    "endDate": "2027-01-29",
-    "title": "Lisansüstü 'E' Notlarının Kesin Nota Dönüştürülmesinin Son Günü",
-    "type": "deadline",
-    "level": "graduate"
+    "startDate": "2027-01-04",
+    "endDate": "2027-01-17",
+    "title": "Önlisans ve Lisans Programlarında Yarıyıl Genel Sınavları",
+    "type": "exam",
+    "level": "undergraduate"
   },
   {
     "startDate": "2027-01-11",
@@ -681,10 +497,72 @@
     "level": "graduate"
   },
   {
+    "startDate": "2027-01-15",
+    "endDate": "2027-01-15",
+    "title": "Lisansüstü Yeterlik Sınavına Girilmesinin Son Günü",
+    "type": "deadline",
+    "level": "graduate"
+  },
+  {
+    "startDate": "2027-01-18",
+    "endDate": "2027-01-18",
+    "title": "Bahar Yarıyılı Yandal/Çift Anadal Kontenjanlarının Açıklanması",
+    "type": "academic",
+    "level": "undergraduate"
+  },
+  {
+    "startDate": "2027-01-18",
+    "endDate": "2027-02-09",
+    "title": "Yarıyıl Tatili",
+    "type": "term"
+  },
+  {
+    "startDate": "2027-01-20",
+    "endDate": "2027-01-20",
+    "title": "Lisansüstü Genel Sınav Notlarının İletilmesi Son Günü",
+    "type": "admin",
+    "level": "graduate"
+  },
+  {
+    "startDate": "2027-01-20",
+    "endDate": "2027-01-20",
+    "title": "Lisansüstü Tez Savunma Sınavına Girilmesinin Son Günü",
+    "type": "deadline",
+    "level": "graduate"
+  },
+  {
+    "startDate": "2027-01-20",
+    "endDate": "2027-01-20",
+    "title": "Yarıyıl Genel Sınav Sonuçlarının İletilmesi Son Günü",
+    "type": "admin",
+    "level": "undergraduate"
+  },
+  {
+    "startDate": "2027-01-22",
+    "endDate": "2027-01-22",
+    "title": "Yüksek Lisans Tez Önerilerinin Enstitüye Bildirilmesinin Son Günü",
+    "type": "deadline",
+    "level": "graduate"
+  },
+  {
+    "startDate": "2027-01-25",
+    "endDate": "2027-01-31",
+    "title": "Bütünleme Sınavları",
+    "type": "exam",
+    "level": "undergraduate"
+  },
+  {
     "startDate": "2027-01-27",
     "endDate": "2027-01-29",
     "title": "Lisansüstü Genel Başarı Değerlendirme Sınavları (Bahar)",
     "type": "exam",
+    "level": "graduate"
+  },
+  {
+    "startDate": "2027-01-29",
+    "endDate": "2027-01-29",
+    "title": "Lisansüstü 'E' Notlarının Kesin Nota Dönüştürülmesinin Son Günü",
+    "type": "deadline",
     "level": "graduate"
   },
   {
@@ -703,10 +581,45 @@
   },
   {
     "startDate": "2027-02-03",
+    "endDate": "2027-02-03",
+    "title": "Bütünleme Sınav Sonuçlarının İletilmesi Son Günü",
+    "type": "admin",
+    "level": "undergraduate"
+  },
+  {
+    "startDate": "2027-02-03",
     "endDate": "2027-02-10",
     "title": "Lisansüstü Yeni Kazanan Öğrenci Kayıtları (Bahar)",
     "type": "academic",
     "level": "graduate"
+  },
+  {
+    "startDate": "2027-02-05",
+    "endDate": "2027-02-05",
+    "title": "Bahar Yarıyılı Yandal/Çift Anadal Son Başvuru Tarihi",
+    "type": "deadline",
+    "level": "undergraduate"
+  },
+  {
+    "startDate": "2027-02-08",
+    "endDate": "2027-02-12",
+    "title": "Lisansüstü Ders Programlarının Yapılması ve Harç Ödemeleri (Bahar)",
+    "type": "academic",
+    "level": "graduate"
+  },
+  {
+    "startDate": "2027-02-08",
+    "endDate": "2027-02-19",
+    "title": "Bahar Yarıyılı Yandal/Çift Anadal Değerlendirme ve Sonuçların İlan Tarihleri",
+    "type": "admin",
+    "level": "undergraduate"
+  },
+  {
+    "startDate": "2027-02-10",
+    "endDate": "2027-02-12",
+    "title": "Ders Programlarının Yapılması",
+    "type": "academic",
+    "level": "undergraduate"
   },
   {
     "startDate": "2027-02-11",
@@ -723,18 +636,17 @@
     "level": "graduate"
   },
   {
-    "startDate": "2027-02-22",
-    "endDate": "2027-02-26",
-    "title": "Özel Öğrenci Kayıtları (Bahar)",
-    "type": "academic",
-    "level": "graduate"
+    "startDate": "2027-02-15",
+    "endDate": "2027-02-15",
+    "title": "Tüm Programlarda Ders Başlangıç Tarihi",
+    "type": "term"
   },
   {
-    "startDate": "2027-02-08",
-    "endDate": "2027-02-12",
-    "title": "Lisansüstü Ders Programlarının Yapılması ve Harç Ödemeleri (Bahar)",
-    "type": "academic",
-    "level": "graduate"
+    "startDate": "2027-02-15",
+    "endDate": "2027-02-21",
+    "title": "Mezuniyetine En Fazla Üç Dersi Kalan Öğrencilerin Sınavları",
+    "type": "exam",
+    "level": "undergraduate"
   },
   {
     "startDate": "2027-02-22",
@@ -744,17 +656,59 @@
     "level": "graduate"
   },
   {
-    "startDate": "2027-06-14",
-    "endDate": "2027-06-25",
-    "title": "Lisansüstü Yarıyıl Genel Sınavları (Bahar)",
-    "type": "exam",
+    "startDate": "2027-02-22",
+    "endDate": "2027-02-26",
+    "title": "Özel Öğrenci Kayıtları (Bahar)",
+    "type": "academic",
     "level": "graduate"
   },
   {
-    "startDate": "2027-06-30",
-    "endDate": "2027-06-30",
-    "title": "Lisansüstü Genel Sınav Notlarının İletilmesi Son Günü (Bahar)",
-    "type": "admin",
+    "startDate": "2027-02-24",
+    "endDate": "2027-02-26",
+    "title": "Ekle-Sil Haftası",
+    "type": "academic",
+    "level": "undergraduate"
+  },
+  {
+    "startDate": "2027-02-26",
+    "endDate": "2027-02-26",
+    "title": "Öğrenci Katkı Payı/Öğrenim Ücretlerinin Ödenmesinin Son Günü",
+    "type": "deadline",
+    "level": "undergraduate"
+  },
+  {
+    "startDate": "2027-03-08",
+    "endDate": "2027-03-11",
+    "title": "Ramazan Bayramı",
+    "type": "holiday",
+    "level": "undergraduate"
+  },
+  {
+    "startDate": "2027-03-16",
+    "endDate": "2027-03-16",
+    "title": "Erasmus Giden Öğrencilerin Geç Ders Kayıt Son Tarihi",
+    "type": "deadline",
+    "level": "undergraduate"
+  },
+  {
+    "startDate": "2027-04-23",
+    "endDate": "2027-04-23",
+    "title": "Ulusal Egemenlik ve Çocuk Bayramı",
+    "type": "holiday",
+    "level": "undergraduate"
+  },
+  {
+    "startDate": "2027-05-01",
+    "endDate": "2027-05-01",
+    "title": "Emek ve Dayanışma Günü",
+    "type": "holiday",
+    "level": "undergraduate"
+  },
+  {
+    "startDate": "2027-05-14",
+    "endDate": "2027-05-14",
+    "title": "Lisansüstü Tez Savunma Sınavı Jüri Tekliflerinin Enstitüye Bildirilmesi Son Günü (Bahar)",
+    "type": "deadline",
     "level": "graduate"
   },
   {
@@ -765,11 +719,38 @@
     "level": "graduate"
   },
   {
-    "startDate": "2027-05-14",
-    "endDate": "2027-05-14",
-    "title": "Lisansüstü Tez Savunma Sınavı Jüri Tekliflerinin Enstitüye Bildirilmesi Son Günü (Bahar)",
-    "type": "deadline",
+    "startDate": "2027-05-15",
+    "endDate": "2027-05-19",
+    "title": "Kurban Bayramı",
+    "type": "holiday",
+    "level": "undergraduate"
+  },
+  {
+    "startDate": "2027-05-19",
+    "endDate": "2027-05-19",
+    "title": "Atatürk'ü Anma Gençlik ve Spor Bayramı",
+    "type": "holiday",
+    "level": "undergraduate"
+  },
+  {
+    "startDate": "2027-06-06",
+    "endDate": "2027-06-06",
+    "title": "Tüm Programlarda Ders Bitiş Tarihi",
+    "type": "term"
+  },
+  {
+    "startDate": "2027-06-14",
+    "endDate": "2027-06-25",
+    "title": "Lisansüstü Yarıyıl Genel Sınavları (Bahar)",
+    "type": "exam",
     "level": "graduate"
+  },
+  {
+    "startDate": "2027-06-14",
+    "endDate": "2027-06-27",
+    "title": "Önlisans ve Lisans Programlarında Yarıyıl Genel Sınavları",
+    "type": "exam",
+    "level": "undergraduate"
   },
   {
     "startDate": "2027-06-25",
@@ -779,9 +760,51 @@
     "level": "graduate"
   },
   {
+    "startDate": "2027-06-30",
+    "endDate": "2027-06-30",
+    "title": "Lisansüstü Genel Sınav Notlarının İletilmesi Son Günü (Bahar)",
+    "type": "admin",
+    "level": "graduate"
+  },
+  {
+    "startDate": "2027-06-30",
+    "endDate": "2027-06-30",
+    "title": "Yarıyıl Genel Sınav Sonuçlarının İletilmesi Son Günü",
+    "type": "admin",
+    "level": "undergraduate"
+  },
+  {
+    "startDate": "2027-07-05",
+    "endDate": "2027-07-11",
+    "title": "Bütünleme Sınavları",
+    "type": "exam",
+    "level": "undergraduate"
+  },
+  {
     "startDate": "2027-07-09",
     "endDate": "2027-07-09",
     "title": "Lisansüstü 'E' Notlarının Kesin Nota Dönüştürülmesinin Son Günü (Bahar)",
+    "type": "deadline",
+    "level": "graduate"
+  },
+  {
+    "startDate": "2027-07-14",
+    "endDate": "2027-07-14",
+    "title": "Bütünleme Sınav Sonuçlarının İletilmesi Son Günü",
+    "type": "admin",
+    "level": "undergraduate"
+  },
+  {
+    "startDate": "2027-07-15",
+    "endDate": "2027-07-15",
+    "title": "Demokrasi ve Milli Birlik Günü",
+    "type": "holiday",
+    "level": "undergraduate"
+  },
+  {
+    "startDate": "2027-07-16",
+    "endDate": "2027-07-16",
+    "title": "Lisansüstü 'E' Notlarının (Özel Konular) Kesin Nota Dönüştürülmesinin Son Günü (Bahar)",
     "type": "deadline",
     "level": "graduate"
   },
@@ -793,11 +816,11 @@
     "level": "graduate"
   },
   {
-    "startDate": "2027-07-16",
-    "endDate": "2027-07-16",
-    "title": "Lisansüstü 'E' Notlarının (Özel Konular) Kesin Nota Dönüştürülmesinin Son Günü (Bahar)",
-    "type": "deadline",
-    "level": "graduate"
+    "startDate": "2027-07-26",
+    "endDate": "2027-08-01",
+    "title": "Mezuniyetine En Fazla Üç Dersi Kalan Öğrencilerin Sınavları",
+    "type": "exam",
+    "level": "undergraduate"
   },
   {
     "startDate": "2027-07-30",
@@ -805,5 +828,19 @@
     "title": "Yüksek Lisans Tez Önerilerinin Enstitüye Bildirilmesinin Son Günü (Bahar)",
     "type": "deadline",
     "level": "graduate"
+  },
+  {
+    "startDate": "2027-08-30",
+    "endDate": "2027-08-30",
+    "title": "Zafer Bayramı",
+    "type": "holiday",
+    "level": "undergraduate"
+  },
+  {
+    "startDate": "2027-10-28",
+    "endDate": "2027-10-29",
+    "title": "Cumhuriyet Bayramı",
+    "type": "holiday",
+    "level": "undergraduate"
   }
 ]
