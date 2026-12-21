@@ -29,6 +29,13 @@ Portal CDN'i boyutlandırmayı kendi yapıyor:
 Bu sayede fotoğrafları depoda tutmuyoruz; hoca portaldeki fotoğrafını
 güncellediğinde site de kendiliğinden güncelleniyor.
 Eski fs.hacettepe.edu.tr adresleri HTML yorumu olarak korunuyor.
+
+YEDEK FOTOĞRAF (21.12.2026)
+Portal Cloudflare güvenlik doğrulamasına geçince resim istekleri reddedildi
+ve sitedeki tüm kadro fotoğrafları kırık göründü. Bu yüzden her <img>'e
+eski_foto adresi data-yedek olarak ekleniyor; portal fotoğrafı açılmazsa
+onerror ile fs.hacettepe.edu.tr kopyasına geçiliyor. Portal düzelirse
+ziyaretçi yine portal fotoğrafını görür.
 """
 
 import argparse
@@ -170,6 +177,14 @@ def kisi_sira_anahtari(p, dil):
 
 def k(s):
     return html.escape(str(s or ""), quote=True)
+
+
+def yedek_foto(p):
+    """Portal fotoğrafı yüklenemezse eski fs.hacettepe fotoğrafına geçiş."""
+    if not p.get("eski_foto"):
+        return ""
+    return (f' data-yedek="{k(p["eski_foto"])}" '
+            f'onerror="this.onerror=null;this.src=this.dataset.yedek"')
 
 
 def bas_harfler(ad):
@@ -326,7 +341,7 @@ def kisi_html(p, dil, t):
 
     if p.get("foto"):
         gorsel = (f'<img src="{k(p["foto"] + FOTO_BOYUT)}" alt="{k(ad)}" '
-                  f'loading="lazy" width="76" height="96">')
+                  f'loading="lazy" width="76" height="96"{yedek_foto(p)}>')
     else:
         gorsel = f'<div class="kisi-bas" aria-hidden="true">{k(bas_harfler(sade_ad))}</div>'
 
@@ -510,7 +525,7 @@ def yonetim_uret(yonetim, kisi_dizini, dil):
 
         if p.get("foto"):
             gorsel = (f'<img src="{k(p["foto"] + FOTO_BOYUT)}" alt="{k(tam)}" '
-                      f'loading="lazy" width="120" height="150">')
+                      f'loading="lazy" width="120" height="150"{yedek_foto(p)}>')
         else:
             gorsel = f'<div class="kisi-bas" aria-hidden="true">{k(bas_harfler(sade_ad))}</div>'
 
