@@ -327,7 +327,8 @@
     }
 
     // Icerigi CMS sayfasinin icerik alanina koyar ve CMS'e yapistirilmis bir
-    // duyuruyla ayni yoldan (alt sayfa) gecirir; boylece ikisi ayni gorunur.
+    // duyuruyla ayni yoldan (alt sayfa) gecirir. CMS'in icerik ustundeki .baslik
+    // satiri kaldirilir: baslik zaten duyurunun kendi h1'inde var.
     function depoDuyurusunuYukle() {
         fetch(baseUrl + '/duyurular/' + istenenDepoDuyurusu() + '.html' + cacheBuster)
             .then(function (res) {
@@ -338,8 +339,7 @@
                 var icerik = document.querySelector('.icerik');
                 icerik.innerHTML = html;
                 var baslik = document.querySelector('.baslik');
-                var h1 = icerik.querySelector('h1');
-                if (baslik && h1) baslik.textContent = h1.textContent;
+                if (baslik) baslik.remove();
                 baslat(document, false);
             })
             .catch(function (err) {
