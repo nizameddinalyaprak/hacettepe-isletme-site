@@ -299,6 +299,8 @@
         hazirOlunca(function () { baslat(document, false); });
     } else if (isHomePage) {
         icerikCek(baseUrl + contentFolder + '/index.html' + cacheBuster);
+    } else if (aktifRota && aktifRota.ozel === 'duyurular' && istenenDepoDuyurusu()) {
+        hazirOlunca(depoDuyurusunuYukle);
     } else if (aktifRota && aktifRota.ozel === 'duyurular') {
         hazirOlunca(duyurularSayfasiniYukle);
     } else if (aktifRota) {
@@ -308,6 +310,85 @@
     } else {
         // ALT SAYFA: Mevcut CMS icerigini koru, sadece modernlestir.
         hazirOlunca(function () { baslat(document, false); });
+    }
+
+    // --- DEPODAKI DUYURULAR ------------------------------------------------
+    // HU-IYS'ye girmeden, dogrudan GitHub'dan yayimlanan duyurular:
+    //   duyurular/liste.json    -> [{ "dosya", "baslik", "tarih": "YYYY-MM-DD SS:DD:SS" }]
+    //   duyurular/<dosya>.html  -> duyurunun icerigi
+    // CMS'in /tr/duyurular listesine tarih sirasina gore satir olarak eklenirler;
+    // ana sayfa, kayan bant ve duyurular sayfasi ayni listeyi okudugu icin ucunde
+    // de gorunurler. liste.json okunamazsa CMS listesi oldugu gibi kalir.
+    var DUYURU_ADRESI = '/tr/menu/duyurular-228?duyuru=';
+
+    function istenenDepoDuyurusu() {
+        var m = search.match(/[?&]duyuru=([a-z0-9-]+)(&|$)/);
+        return m ? m[1] : null;
+    }
+
+    // Icerigi CMS sayfasinin icerik alanina koyar ve CMS'e yapistirilmis bir
+    // duyuruyla ayni yoldan (alt sayfa) gecirir; boylece ikisi ayni gorunur.
+    function depoDuyurusunuYukle() {
+        fetch(baseUrl + '/duyurular/' + istenenDepoDuyurusu() + '.html' + cacheBuster)
+            .then(function (res) {
+                if (!res.ok) throw new Error('HTTP ' + res.status);
+                return res.text();
+            })
+            .then(function (html) {
+                var icerik = document.querySelector('.icerik');
+                icerik.innerHTML = html;
+                var baslik = document.querySelector('.baslik');
+                var h1 = icerik.querySelector('h1');
+                if (baslik && h1) baslik.textContent = h1.textContent;
+                baslat(document, false);
+            })
+            .catch(function (err) {
+                console.warn('[loader] Duyuru acilamadi, liste gosteriliyor:', err);
+                duyurularSayfasiniYukle();
+            });
+    }
+
+    function duyuruListesiCek() {
+        var depo = fetch(baseUrl + '/duyurular/liste.json' + cacheBuster)
+            .then(function (res) { return res.ok ? res.json() : []; })
+            .catch(function () { return []; });
+        var cms = fetch('/tr/duyurular' + cacheBuster).then(function (res) { return res.text(); });
+
+        return Promise.all([cms, depo]).then(function (sonuc) {
+            var doc = new DOMParser().parseFromString(sonuc[0], 'text/html');
+            try {
+                depoDuyurulariniEkle(doc, sonuc[1]);
+            } catch (err) {
+                console.warn('[loader] Depodaki duyurular listeye eklenemedi:', err);
+            }
+            return doc;
+        });
+    }
+
+    function depoDuyurulariniEkle(doc, duyurular) {
+        var ilkTarih = doc.querySelector('tbody tr .tarih');
+        if (!ilkTarih || !duyurular.length) return;
+        var govde = ilkTarih.closest('tbody');
+
+        duyurular.forEach(function (d) {
+            var satir = doc.createElement('tr');
+            var hucre = doc.createElement('td');
+            var link = doc.createElement('a');
+            var tarih = doc.createElement('span');
+            link.setAttribute('href', DUYURU_ADRESI + d.dosya);
+            link.textContent = d.baslik;
+            tarih.className = 'tarih';
+            tarih.textContent = d.tarih;
+            hucre.append(link, ' ', tarih);
+            satir.appendChild(hucre);
+
+            // En yeni ustte: kendisinden eski ilk satirin onune gir.
+            var sonraki = Array.from(govde.rows).find(function (r) {
+                var t = r.querySelector('.tarih');
+                return t && t.textContent.trim() <= d.tarih;
+            });
+            govde.insertBefore(satir, sonraki || null);
+        });
     }
 
     // --- OZEL DURUM: DUYURULAR SAYFASI -------------------------------------
@@ -408,10 +489,8 @@
             if (next) next.onclick = function () { if (annState.currentPage < total) { annState.currentPage++; updateAnnDisplay(); window.scrollTo({ top: 0, behavior: 'smooth' }); } };
         }
 
-        fetch('/tr/duyurular' + cacheBuster)
-            .then(function (res) { return res.text(); })
-            .then(function (html) {
-                var sourceDoc = new DOMParser().parseFromString(html, 'text/html');
+        duyuruListesiCek()
+            .then(function (sourceDoc) {
                 var anaIcerik = duyuruKokBul(sourceDoc);
                 var items = anaIcerik.querySelectorAll('tr, li, .announcement-item');
                 if (items.length === 0) items = anaIcerik.querySelectorAll('a');
@@ -1579,16 +1658,8 @@
             return;
         }
 
-        var duyuruURL = '/tr/duyurular' + cacheBuster; // Cache buster ekle
-
-        fetch(duyuruURL)
-            .then(res => {
-                return res.text();
-            })
-            .then(html => {
-                var parser = new DOMParser();
-                var doc = parser.parseFromString(html, 'text/html');
-
+        duyuruListesiCek()
+            .then(doc => {
                 var anaIcerik = doc.querySelector('.col-lg-9') || doc.querySelector('.icerik');
                 var duyuruSatirlari = [];
 

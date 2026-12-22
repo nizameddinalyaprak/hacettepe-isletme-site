@@ -1,0 +1,130 @@
+<!-- C1: DUYURU İÇERİĞİ -->
+<div class="exam-announcement-wrapper">
+    <style>
+        .exam-announcement-wrapper {
+            font-family: 'Outfit', 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+            color: #334155; line-height: 1.6; max-width: 1000px; margin: 0 auto; padding: 10px;
+        }
+        .exam-card {
+            background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05); overflow: hidden; margin-bottom: 24px;
+        }
+        .exam-header {
+            background: linear-gradient(135deg, #ac232d 0%, #7c1a22 100%);
+            padding: 40px 32px; color: #ffffff; text-align: center;
+        }
+        .exam-badge {
+            display: inline-block; background-color: rgba(255, 255, 255, 0.15); backdrop-filter: blur(8px);
+            padding: 6px 18px; border-radius: 30px; font-size: 12px; font-weight: 700; margin-bottom: 20px;
+            text-transform: uppercase; letter-spacing: 1.5px; border: 1px solid rgba(255, 255, 255, 0.2); color: #ffffff !important;
+        }
+        .exam-title { font-size: 26px; font-weight: 800; margin: 0 0 12px 0; line-height: 1.3; letter-spacing: -0.5px; color: #ffffff !important; }
+        .exam-subtitle { font-size: 15px; opacity: 0.9; margin: 0; font-weight: 500; letter-spacing: 0.5px; color: #ffffff !important; }
+        .exam-content { padding: 40px; }
+
+        .exam-info-box {
+            background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 16px; padding: 30px; margin-bottom: 30px;
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+        }
+        .exam-info-item { display: flex; align-items: flex-start; gap: 16px; }
+        .exam-info-icon-wrapper { background-color: #fee2e2; border-radius: 12px; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .exam-info-icon { color: #ac232d; font-size: 18px; }
+        .exam-info-content { flex: 1; }
+        .exam-info-label { font-weight: 700; color: #64748b; font-size: 11px; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 4px; }
+        .exam-info-value { font-weight: 700; font-size: 14.5px; color: #1e293b; line-height: 1.45; }
+
+        .exam-section-title {
+            flex-wrap: wrap; font-size: 18px; font-weight: 700; color: #1e293b; margin-top: 30px; margin-bottom: 16px;
+            border-bottom: 2px solid #f1f5f9; padding-bottom: 8px; display: flex; align-items: center; gap: 10px;
+        }
+        .exam-section-title i { color: #ac232d; }
+
+        .exam-text { font-size: 15px; color: #475569; margin-bottom: 20px; text-align: justify; }
+        .exam-text strong { color: #1e293b; }
+
+        .exam-alert {
+            background-color: #fff7ed; border-left: 4px solid #f59e0b; border-radius: 8px; padding: 16px; font-size: 14px; color: #7c2d12;
+            display: flex; gap: 12px; align-items: flex-start; margin-top: 20px; margin-bottom: 20px;
+        }
+        .exam-alert i { color: #d97706; font-size: 18px; margin-top: 2px; }
+
+        .exam-followup { font-size: 14px; color: #64748b; margin-top: 20px; }
+        .exam-followup a { color: #ac232d; font-weight: 600; text-decoration: none; }
+
+        .exam-footer { text-align: right; margin-top: 32px; padding-right: 8px; color: #64748b; font-size: 13.5px; border-top: 1px solid #f1f5f9; padding-top: 20px; }
+        .exam-footer strong { color: #334155; font-weight: 700; }
+
+        .belge-kutu {
+            display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+            background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 18px 22px; margin-top: 24px;
+        }
+        .belge-kutu .belge-ad { font-weight: 700; color: #1e293b; font-size: 15px; }
+        .belge-kutu .belge-alt { font-size: 13px; color: #64748b; }
+        .belge-kutu a {
+            display: inline-block; background: #ac232d; color: #ffffff !important; text-decoration: none;
+            padding: 10px 20px; border-radius: 10px; font-weight: 700; font-size: 14px; white-space: nowrap;
+        }
+
+        .exam-list { margin: 0 0 20px 0; padding-left: 22px; font-size: 15px; color: #475569; }
+        .exam-list li { margin-bottom: 8px; line-height: 1.55; }
+        .exam-list strong { color: #1e293b; }
+
+        @media (max-width: 768px) {
+            .exam-announcement-wrapper { padding: 0 !important; }
+            .exam-announcement-wrapper * { box-sizing: border-box; }
+            .exam-card { border-radius: 12px !important; margin-bottom: 15px !important; }
+            .exam-header { padding: 15px 10px !important; }
+            .exam-title { font-size: 18px !important; }
+            .exam-content { padding: 15px 10px !important; }
+            .exam-info-box { grid-template-columns: 1fr; padding: 12px !important; gap: 12px !important; margin-bottom: 20px !important; }
+            .exam-alert { padding: 10px !important; flex-direction: column; gap: 6px !important; margin-top: 15px !important; margin-bottom: 15px !important; }
+            .exam-text { font-size: 14px !important; margin-bottom: 12px !important; text-align: left !important; }
+            .exam-section-title { margin-top: 20px !important; margin-bottom: 12px !important; font-size: 16px !important; }
+            .belge-kutu { padding: 14px !important; }
+            .exam-list { font-size: 14px !important; padding-left: 18px !important; }
+            .belge-kutu a { width: 100%; text-align: center; }
+        }
+    </style>
+
+    <div class="exam-card">
+        <div class="exam-header">
+            <div class="exam-badge">Duyuru</div>
+            <h1 class="exam-title">Deneme Duyurusu</h1>
+            <p class="exam-subtitle">22 Aralık 2026</p>
+        </div>
+
+        <div class="exam-content">
+            <div class="exam-info-box">
+                <div class="exam-info-item">
+                    <div class="exam-info-icon-wrapper"><i class="fas fa-info-circle exam-info-icon"></i></div>
+                    <div class="exam-info-content">
+                        <div class="exam-info-label">Konu</div>
+                        <div class="exam-info-value">Deneme</div>
+                    </div>
+                </div>
+                <div class="exam-info-item">
+                    <div class="exam-info-icon-wrapper"><i class="far fa-calendar-alt exam-info-icon"></i></div>
+                    <div class="exam-info-content">
+                        <div class="exam-info-label">Tarih</div>
+                        <div class="exam-info-value">22 Aralık 2026 Salı</div>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="exam-section-title"><i class="fas fa-info-circle"></i> Genel Bilgilendirme</h3>
+            <p class="exam-text">Değerli Öğrencilerimiz,</p>
+            <p class="exam-text">Bu bir deneme duyurusudur, herhangi bir işlem yapmanız gerekmemektedir.</p>
+
+            <p class="exam-followup">
+                <i class="fas fa-bullhorn" style="margin-right: 6px; color: #ac232d;"></i>
+                Duyurular için lütfen <a href="https://isletme.hacettepe.edu.tr" target="_blank">isletme.hacettepe.edu.tr</a> adresimizi takip ediniz.
+            </p>
+        </div>
+    </div>
+
+    <div class="exam-footer">
+        <strong>İşletme Bölüm Başkanlığı</strong><br>
+        Hacettepe Üniversitesi İktisadi ve İdari Bilimler Fakültesi
+    </div>
+</div>
